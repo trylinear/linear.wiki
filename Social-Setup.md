@@ -35,6 +35,10 @@
 - Open **Setting** and copy the **App ID** and **App Secret** to either your `.env` file or settings on Heroku.
 ![](http://i.imgur.com/tAdRzuE.jpg)
 
+## Google
+
+<https://developers.google.com/identity/sign-in/web/devconsole-project>
+
 ## Twitter
 
 ### Registering the Application
